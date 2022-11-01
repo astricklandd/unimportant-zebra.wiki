@@ -23,7 +23,8 @@ nodemon: npm i nodemon
 
 express: npm i express
 
-The OAC has 20 kayaks
+
+- The OAC has 20 kayaks
 
 Each kayaks has a name; but w/out knowing them all this may be useless info
 
