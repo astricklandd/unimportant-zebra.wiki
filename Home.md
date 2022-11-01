@@ -14,3 +14,7 @@
 * Justin | GitHub Profile: [NashJ99](https://github.com/NashJ99)
 * Hunter | GitHub Profile: [hunter-mcgriff](https://github.com/hunter-mcgriff)
 * Noah | GitHub Profile: [nkerstiens](https://github.com/nkerstiens)
+
+---
+
+# Our Project > Lion Floats
