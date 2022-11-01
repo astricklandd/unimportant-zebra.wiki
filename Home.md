@@ -1,4 +1,4 @@
-### Welcome to the unimportant-zebra wiki!
+# Welcome to the unimportant-zebra wiki!
 
  - [Home](https://github.com/astricklandd/unimportant-zebra) page.
  - [Issues](https://github.com/astricklandd/unimportant-zebra/issues) section.
@@ -6,4 +6,4 @@
  - [Project proposal](https://github.com/astricklandd/unimportant-zebra/blob/main/oac.md) page.
 
 ## The Floating Lions
-# Meet the team
+### Meet the team
