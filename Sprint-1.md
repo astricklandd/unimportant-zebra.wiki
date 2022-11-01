@@ -11,17 +11,17 @@ For Sprint One, we are trying to have a rough example of the appropriate data re
 
 - Packages To Install
 
-install node.js through web browser: https://nodejs.org/en/download/
+     install node.js through web browser: https://nodejs.org/en/download/
 
-app.js: npm i app.js
+     app.js: npm i app.js
 
-ejs: npm i ejs
+     ejs: npm i ejs
 
-mongodb: npm i mongodb
+     mongodb: npm i mongodb
 
-nodemon: npm i nodemon
+     nodemon: npm i nodemon
 
-express: npm i express
+     express: npm i express
 
 
 - The OAC has 20 kayaks
