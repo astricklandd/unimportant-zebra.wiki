@@ -49,3 +49,9 @@ QUESTION: should we steal OAC source code from above and completely remake their
 Commit to branches, try to not use main as much to ensure proper functionality
 
 Heroku usually deploys one branch at a time, to deploy more than one branch either toggle or pay for heroku membership
+
+# Standup Meeting
+- Get a deployment up
+- Get more people working on code. (front end / back end)
+- Get projects page rearranged. 
+- Add actions
