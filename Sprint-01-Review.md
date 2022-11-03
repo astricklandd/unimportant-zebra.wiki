@@ -12,10 +12,10 @@
 
 
 ***
-*Keep
+*Keep*
 
 ***
-*Trash
+*Trash*
 
 ***
-*Fix
+*Fix*
