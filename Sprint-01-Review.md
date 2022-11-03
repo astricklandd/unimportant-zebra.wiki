@@ -13,7 +13,7 @@
 ***
 
 # Ideas:
-- Employee page, can add/edit/delete users
+- Employee page, can add/edit/delete users can also delete or add a kayak
 - Student page, can add themselves to the database to "reserve" kayak 
 - Both pages should be able to see how many kayaks available and see who has rented them/when
 
