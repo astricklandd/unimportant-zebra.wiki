@@ -13,10 +13,11 @@
 
 ***
 **Keep**
-
+-keep the team split into groups to divide and conquer 
 ***
 **Trash**
+-
 
 ***
 **Fix**
-- 
+-fix having a process and a product team and have two teams one working on the admin page and one working on customer page
