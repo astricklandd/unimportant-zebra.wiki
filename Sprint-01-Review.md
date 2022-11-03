@@ -12,6 +12,14 @@
 
 ***
 
+# Ideas:
+- Employee page, can add/edit/delete users
+- Student page, can add themselves to the database to "reserve" kayak 
+- Both pages should be able to see how many kayaks available and see who has rented them/when
+
+***
+
+
 ## Keep
 - Keep the team split into groups to divide and conquer 
 - We are now deployed to Heroku.
@@ -22,7 +30,7 @@
 ## Trash
 - [ ] Trash the "non coding group'
 - [ ] Trash the add/edit kayak?? 
-- [ ] Trash
+- [ ] Trash working on admin first? Work on customer side.
 
 ***
 
