@@ -12,7 +12,7 @@
 
 
 ***
-**Keep**
+#Keep
 -keep the team split into groups to divide and conquer 
 ***
 **Trash**
