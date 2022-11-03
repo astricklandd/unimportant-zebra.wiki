@@ -22,6 +22,7 @@
 
 ***
 ## Fix
+- [x] Heroku Deployment 
 - [ ] fix having a process and a product team and have two teams one working on the admin page and one working on customer page
 
 - [ ] how we meet as a team, need to meet more outside of class and have a better form of communication
