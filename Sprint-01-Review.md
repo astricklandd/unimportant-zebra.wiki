@@ -30,7 +30,7 @@
 ## Trash
 - [ ] Trash the "non coding group'
 - [ ] Trash the add/edit kayak?? 
-- [ ] Trash working on admin first? Work on customer side.
+- [ ] Trash working on admin first? Work on customer/student side first.
 
 ***
 
