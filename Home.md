@@ -8,12 +8,12 @@
 ## The Floating Lions
 ### Meet the team
 ---
-* Alex | GitHub Profile: [astricklandd](https://github.com/astricklandd)
-* Austin | GitHub Profile: [Kiikz](https://github.com/Kiikz)
-* Adam | GitHub Profile: [AdamWarren01](https://github.com/AdamWarren01)
-* Justin | GitHub Profile: [NashJ99](https://github.com/NashJ99)
-* Hunter | GitHub Profile: [hunter-mcgriff](https://github.com/hunter-mcgriff)
-* Noah | GitHub Profile: [nkerstiens](https://github.com/nkerstiens)
+* Alex | GitHub Profile: [astricklandd](https://github.com/astricklandd) | Email: alexxsriickland@gmail.com
+* Austin | GitHub Profile: [Kiikz](https://github.com/Kiikz) | Email: areach@una.edu
+* Adam | GitHub Profile: [AdamWarren01](https://github.com/AdamWarren01) | Email: 
+* Justin | GitHub Profile: [NashJ99](https://github.com/NashJ99) | Email: 
+* Hunter | GitHub Profile: [hunter-mcgriff](https://github.com/hunter-mcgriff) | Email: huntermmcgriff@gmail.com
+* Noah | GitHub Profile: [nkerstiens](https://github.com/nkerstiens) | Email: noahkerstiens@gmail.com
 
 ---
 
