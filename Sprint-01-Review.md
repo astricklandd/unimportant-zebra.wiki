@@ -42,3 +42,4 @@
 - [ ] Fix readme, wikis, markdowns 
 - [ ] Fix admin page 
 - [ ] Fix renter display
+- [ ] Fix the negative availability. (if kayak<1 print no kayaks avail)
