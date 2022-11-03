@@ -21,7 +21,7 @@
 
 ## Trash
 - [ ] Trash the "non coding group'
-- [ ] Trash 
+- [ ] Trash the add/edit kayak?? 
 - [ ] Trash
 
 ***
