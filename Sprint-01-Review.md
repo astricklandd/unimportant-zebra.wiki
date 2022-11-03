@@ -10,19 +10,27 @@
 ***
 # Meeting Info
 
-
 ***
+
 ## Keep
-- keep the team split into groups to divide and conquer 
+- Keep the team split into groups to divide and conquer 
+- We are now deployed to Heroku.
+- 
 
 ***
 
 ## Trash
+- [ ] Trash the "non coding group'
+- [ ] Trash 
 - [ ] Trash
 
 ***
-## Fix
-- [x] Heroku Deployment 
-- [ ] fix having a process and a product team and have two teams one working on the admin page and one working on customer page
 
-- [ ] how we meet as a team, need to meet more outside of class and have a better form of communication
+## Fix
+- [x] Fix Heroku Deployment 
+- [ ] Fix having a process and a product team and have two teams one working on the admin page and one working on customer page
+- [ ] Fix how we meet as a team, need to meet more outside of class and have a better form of communication
+- [ ] Fix issues page
+- [ ] Fix readme, wikis, markdowns 
+- [ ] Fix admin page 
+- [ ] Fix renter display
