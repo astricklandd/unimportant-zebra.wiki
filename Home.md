@@ -21,7 +21,7 @@
 
 
 ***
-## Our enneagrams - 
+## Our enneagrams.
 - Alex is a type 3, The Achiever. 
 - Austin is a type 9, The Peacemaker. 
 - Adam is a type 1, The Reformer.
@@ -31,4 +31,5 @@
 
 
 ***
-##  Ou
+## Our Communication, Team Roles and Workflow.
+Our group chose the classic text group to use for quick communication. We also agree to be in class as much as possible working together on our product. As a bigger group we have split up work amongst ourselves. With Alex, Justin and Austin focusing on the main brain of code and Hunter, Adam and Noah tackling the front end. Our team has decided to all contribute to the repo build as much as possible including wikis, projects, readmes and how each is formatted. 
