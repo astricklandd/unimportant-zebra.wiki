@@ -23,7 +23,7 @@
 ## Keep
 - Keep the team split into groups to divide and conquer 
 - We are now deployed to Heroku.
-- 
+
 
 ***
 
