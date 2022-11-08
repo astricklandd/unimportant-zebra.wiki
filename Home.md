@@ -24,7 +24,11 @@
 ## Our enneagrams - 
 - Alex is a type 3, The Achiever. 
 - Austin is a type 9, The Peacemaker. 
-- Adam is a type 
+- Adam is a type 1, The Reformer.
 - Justin is a type 9w1, 
 - Hunter is a type 9, The Peacemaker. 
-- Noah
+- Noah is a type 3, The Achiever.
+
+
+***
+##  Ou
