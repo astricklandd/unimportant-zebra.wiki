@@ -18,3 +18,13 @@
 ---
 
 # Our Project > Lion Floats
+
+
+***
+## Our enneagrams - 
+- Alex is a type 3, The Achiever. 
+- Austin is a type 9, The Peacemaker. 
+- Adam is a type 
+- Justin is a type 9w1, 
+- Hunter is a type 9, The Peacemaker. 
+- Noah
