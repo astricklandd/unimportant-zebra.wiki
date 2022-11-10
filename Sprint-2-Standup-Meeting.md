@@ -26,7 +26,7 @@
 ### Trash
 - [ ] Old Issues 
 - [ ] The look of the app, its awful / trash tbh (use codepen to make bootstrap) 
-- [ ] 
+- [ ] multi buttons
 
 ***
 
